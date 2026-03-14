@@ -1,0 +1,5 @@
+{
+  "name": "Assistant Chat",
+  "description": "An enterprise-grade chat application with AI features including Live Audio, Image Generation, and Video Generation.",
+  "requestFramePermissions": ["microphone"]
+}
